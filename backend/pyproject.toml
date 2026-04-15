@@ -1,0 +1,22 @@
+[project]
+name = "mathmover-open-backend"
+version = "0.1.0"
+description = "FastAPI backend for the open-source MathMover clone"
+requires-python = ">=3.11"
+dependencies = [
+  "fastapi>=0.115.0",
+  "httpx>=0.28.0",
+  "pydantic>=2.9.0",
+  "python-multipart>=0.0.9",
+  "uvicorn>=0.32.0",
+]
+
+[dependency-groups]
+dev = [
+  "pytest>=8.3.0",
+]
+
+[tool.pytest.ini_options]
+pythonpath = ["."]
+testpaths = ["tests"]
+
