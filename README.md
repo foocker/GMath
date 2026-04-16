@@ -14,6 +14,16 @@ Open-source MathMover-style application for math teachers.
 - Profile/settings page for configuring a Gemini-compatible API endpoint, API key, and model
 - Real image + prompt generation flow through a configurable OpenAI-compatible chat completions API
 
+## UI Resources
+
+The UI reference assets live in `frontend/public/resources/ui`.
+
+| Case | GeoGebra file | Case preview | Numbered image |
+| --- | --- | --- | --- |
+| Case 1 | [`case1.ggb`](frontend/public/resources/ui/case1.ggb) | ![`case1.png`](frontend/public/resources/ui/case1.png) | ![`1.png`](frontend/public/resources/ui/1.png) |
+| Case 2 | [`case2.ggb`](frontend/public/resources/ui/case2.ggb) | ![`case2.png`](frontend/public/resources/ui/case2.png) | ![`2.png`](frontend/public/resources/ui/2.png) |
+| Case 3 | [`case3.ggb`](frontend/public/resources/ui/case3.ggb) | ![`case3.png`](frontend/public/resources/ui/case3.png) | ![`3.png`](frontend/public/resources/ui/3.png) |
+
 ## Backend
 
 ```bash
